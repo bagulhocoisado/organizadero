@@ -1,6 +1,6 @@
 {
   "name": "organizador-contas",
-  "version": "41.0.0",
+  "version": "41.0.1",
   "description": "Organizador de Contas - Aplicativo Desktop",
   "main": "main.js",
   "scripts": {
